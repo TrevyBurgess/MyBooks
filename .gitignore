@@ -2,6 +2,7 @@
 *.apk
 
 # Ignored files
+*.jpg
 *.jpeg
 *.png
 
